@@ -2,6 +2,7 @@ public class Cliente {
     private int id;
     private String nombre;
     private String correo;
+    private String telefono;
 
     public Cliente(int id, String nombre, String correo) {
         this.id = id;
