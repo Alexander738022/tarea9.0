@@ -15,4 +15,8 @@ public class Cliente {
         System.out.println("Nombre: " + nombre);
         System.out.println("Correo: " + correo);
     }
+
+    public void saludar() {
+    System.out.println("Bienvenido " + nombre);
+    }
 }
