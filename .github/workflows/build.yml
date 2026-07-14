@@ -1,0 +1,27 @@
+name: Build Java
+
+on:
+  push:
+    branches:
+      - main
+      - feature-*
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compilar proyecto
+        run: javac src/*.java
